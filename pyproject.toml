@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timetraveler"
+version = "1.0.0"
+description = "TimeTraveler: Temporal Strategy Planning with Time Dictionary for Streaming Video Understanding"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+include = ["timetraveler*"]

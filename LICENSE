@@ -19,3 +19,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+third_party/lmms-eval is derived from lmms-eval (https://github.com/EvolvingLMMs-Lab/lmms-eval,
+commit 2c08ee55) and keeps its original MIT license (third_party/lmms-eval/LICENSE).
